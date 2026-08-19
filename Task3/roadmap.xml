@@ -1,0 +1,106 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram id="roadmap-final" name="Roadmap">
+    <mxGraphModel dx="6200" dy="4121" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wnemEBZFZfSXzCACKCQY-13" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1670" y="-1803.6000000000001" width="1610" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-10" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1670" y="-1580" width="1610" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-11" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1670" y="-1355" width="1610" height="275" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-1" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-3020" y="-1590" width="340" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-2" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-3020" y="-1370" width="340" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-4" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2670" y="-1590" width="610" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-5" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2670" y="-1365" width="610" height="285" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-7" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2040" y="-1580" width="360" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="wnemEBZFZfSXzCACKCQY-8" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2040" y="-1355" width="360" height="275" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-block" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-3020" y="-1806.8" width="340" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-block" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2670" y="-1803.6" width="610" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-block" value="" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2040" y="-1803.6" width="360" height="196.8" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-label" value="Q1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="-3020" y="-1900" width="340" height="74.4" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-label" value="Q2" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="-2670" y="-1899.9999999999998" width="610" height="74.4" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-label" value="Q3" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="-2040" y="-1900" width="360" height="74.4" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-label" value="Q4" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="-1670" y="-1900" width="1610" height="74.4" as="geometry" />
+        </mxCell>
+        <mxCell id="system-product" value="Продуктовая команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" parent="1" vertex="1">
+          <mxGeometry x="-3150" y="-1590" width="120" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="system-infra" value="Инфраструктурная команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" parent="1" vertex="1">
+          <mxGeometry x="-3150" y="-1361.6" width="120" height="281.6" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-task1" value="T1 - Определение, описание и проектирование доменов" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-3000" y="-1780" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="q1-task2" value="T2 - Разработка MVP ETL (Airflow)" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2780" y="-1570" width="310" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-task1" value="T3 - Конфигурация облачной инфраструктуры" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2440" y="-1350" width="410" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q2-task2" value="T4 - Запуск ETL (Airflow)" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2470" y="-1496.6" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-task1" value="T5 - Разработка MVP DataLake на базе Apache Iceberg + Nessie" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-2270" y="-1496.6" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q3-task2" value="T6 - Развертывание и конфигурация DataLake" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1960" y="-1290" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task1" value="T7 - Разработка портала самообслуживания (Dremio)" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1920" y="-1496.6" width="480" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task2" value="T8 - Подключение сервисов (новых) через API" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1740" y="-1231.6" width="310" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task3" value="T9 - Проектирование интеграций с внешними системами" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1650" y="-1770" width="550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task4" value="T10 - Настройка Nessie + Dremio для интеграционных систем" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1430" y="-1496.6" width="350" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task5" value="T11 - Настройка сервисов в облаке для шифрования чувствительных данных" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1410" y="-1231.6" width="350" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task6" value="T12 - Переключение основных потоков API на Data Lake" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1040" y="-1231.6" width="550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q4-task7" value="T13 - Отключение легаси систем" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-800" y="-1175" width="550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n4KnCIm-Gy3ePNk8QN03-1" value="Операционная команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="-3150" y="-1806.8" width="120" height="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
