@@ -14,7 +14,7 @@ provider "yandex" {
 }
 
 data "yandex_compute_image" "ubuntu" {
-  family = "ubuntu-2204-lts"
+  family = var.ubuntu_image_family
 }
 
 locals {
@@ -22,107 +22,107 @@ locals {
 }
 
 resource "yandex_compute_disk" "minio_data" {
-  count = 2
+  count = var.replicas.minio
   name  = "minio-data-${count.index + 1}"
   type  = "network-ssd"
   zone  = var.yc_zone
-  size  = 100
+  size  = var.disk_sizes.minio_data
 }
 
 resource "yandex_compute_disk" "nessie_data" {
-  count = 2
+  count = var.replicas.nessie
   name  = "nessie-data-${count.index + 1}"
   type  = "network-ssd"
   zone  = var.yc_zone
-  size  = 50
+  size  = var.disk_sizes.nessie_data
 }
 
 resource "yandex_compute_instance" "airflow" {
-  count = 3
+  count = var.replicas.airflow
   name  = "airflow-${count.index + 1}"
   zone  = var.yc_zone
 
   resources {
-    cores  = 4
-    memory = 8
+    cores  = var.vm_specs.airflow.cores
+    memory = var.vm_specs.airflow.memory
   }
 
   boot_disk {
     initialize_params {
       image_id = data.yandex_compute_image.ubuntu.image_id
-      size     = 50
+      size     = var.disk_sizes.airflow_boot
       type     = "network-hdd"
     }
   }
 
   network_interface {
     subnet_id = local.subnet_id
-    nat       = true
+    nat       = var.enable_nat.airflow
   }
 }
 
 resource "yandex_compute_instance" "portal" {
-  count = 1
+  count = var.replicas.portal
   name  = "portal"
   zone  = var.yc_zone
 
-  resources {
-    cores  = 2
-    memory = 4
+ resources {
+    cores  = var.vm_specs.portal.cores
+    memory = var.vm_specs.portal.memory
   }
 
   boot_disk {
     initialize_params {
       image_id = data.yandex_compute_image.ubuntu.image_id
-      size     = 30
+      size     = var.disk_sizes.portal_boot
       type     = "network-hdd"
     }
   }
 
   network_interface {
     subnet_id = local.subnet_id
-    nat       = true
+    nat       = var.enable_nat.portal
   }
 }
 
 resource "yandex_compute_instance" "dremio" {
-  count = 1
+  count = var.replicas.dremio
   name  = "dremio"
   zone  = var.yc_zone
 
   resources {
-    cores  = 8
-    memory = 16
+    cores  = var.vm_specs.dremio.cores
+    memory = var.vm_specs.dremio.memory
   }
 
   boot_disk {
     initialize_params {
       image_id = data.yandex_compute_image.ubuntu.image_id
-      size     = 50
+      size     = var.disk_sizes.dremio_boot
       type     = "network-hdd"
     }
   }
 
   network_interface {
     subnet_id = local.subnet_id
-    nat       = true
+    nat       = var.enable_nat.dremio
   }
 }
 
 resource "yandex_compute_instance" "minio" {
-  count = 2
+  count = var.replicas.minio
   name  = "minio-${count.index + 1}"
   zone  = var.yc_zone
 
   resources {
-    cores  = 4
-    memory = 8
+    cores  = var.vm_specs.minio.cores
+    memory = var.vm_specs.minio.memory
   }
 
   boot_disk {
     initialize_params {
       image_id = data.yandex_compute_image.ubuntu.image_id
-      size     = 50
+      size     = var.disk_sizes.minio_boot
       type     = "network-ssd"
     }
   }
@@ -133,24 +133,24 @@ resource "yandex_compute_instance" "minio" {
 
   network_interface {
     subnet_id = local.subnet_id
-    nat       = true
+    nat       = var.enable_nat.minio
   }
 }
 
 resource "yandex_compute_instance" "nessie" {
-  count = 2
+  count = var.replicas.nessie
   name  = "nessie-${count.index + 1}"
   zone  = var.yc_zone
 
   resources {
-    cores  = 2
-    memory = 4
+    cores  = var.vm_specs.nessie.cores
+    memory = var.vm_specs.nessie.memory
   }
 
   boot_disk {
     initialize_params {
       image_id = data.yandex_compute_image.ubuntu.image_id
-      size     = 30
+      size     = var.disk_sizes.nessie_boot
       type     = "network-ssd"
     }
   }
@@ -161,6 +161,6 @@ resource "yandex_compute_instance" "nessie" {
 
   network_interface {
     subnet_id = local.subnet_id
-    nat       = true
+    nat       = var.enable_nat.nessie
   }
 }
