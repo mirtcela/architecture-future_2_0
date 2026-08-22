@@ -1,0 +1,5 @@
+yc_cloud_id  = "ваш_cloud_id"
+yc_folder_id = "ваш_folder_id"
+yc_zone      = "ru-central1-a"
+subnet_id    = "ваш_subnet_id"
+service_account_key_content = "key.json"
